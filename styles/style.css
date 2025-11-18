@@ -1,0 +1,112 @@
+* {
+  background-color: #d3d3d3;
+}
+
+body {
+  font-family: "Barrio", system-ui;
+  margin: 0;
+  padding: 0;
+  /* background-color: #E8E8E8;  */
+  text-align: center;
+}
+
+.header-section {
+    display: flex;
+    flex-direction: column;;
+    justify-content: center;
+    gap: 5px;
+    align-items: center;
+    padding: 20px 0;
+  
+}
+
+header {
+  text-align: center;
+}
+
+.home-page-icon {
+  width: 80px;
+  margin-bottom: 0;
+}
+
+.site-title {
+  font-family: "Chewy", cursive;
+  font-size: px;
+  color: #ff85c2;
+  margin: 0;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.4);
+}
+
+.Welcome-title {
+  font-family: 'Chewy', cursive;
+  font-size: 25px;
+  color: #ff85c2;
+  margin-top: 0;
+  text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.4);
+
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+nav a {
+  font-size: 1.1rem;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+nav li {
+  display: inline-block;
+  margin: 0 6px;
+}
+
+
+nav a {
+  font-size: 1.1rem;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 999px;      
+  background-color: white;
+  color: #6a5acd;            
+  font-family: "Chewy", cursive;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  display: inline-block;
+}
+
+
+nav a:hover {
+  background-color: #6a5acd;
+  color: white;
+  transform: translateY(-2px);
+  transition: all 0.2s ease-in-out;
+}
+
+
+h1 {
+  color: #6a5acd;
+  font-family: "Chewy", cursive;
+  font-size: 50px;
+  text-align: center;
+  margin : 0;
+  padding: 0;
+}
+
+li {
+  display: inline;
+  margin: 5px;
+}
+
+footer {
+  color: #6a5acd;
+  margin: 30px 20px;
+  font-weight: bold;
+}
