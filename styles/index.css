@@ -22,6 +22,7 @@ main a[href] {
 }
 
 .photo-credit-section {
+  display: flex;
     background-color: hsla(34, 78%, 91%, 0.25)
 }
 
@@ -48,6 +49,7 @@ main a[href] {
     font-style: italic;
     line-height: 1;
     color: #eb6a0e;
+    display: block;
 }
 
 .welcome-section {
