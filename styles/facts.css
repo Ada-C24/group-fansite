@@ -1,0 +1,87 @@
+/* === Global Page Setup === */
+body {
+    margin: 0;
+    font-family: Verdana, Tahoma, sans-serif;
+    background-image: linear-gradient(rgba(255, 255, 255, .7)), url("../assets/leafy-background.webp");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: #2B5749;
+    line-height: 1.6;
+}
+
+/* === Main Content Box === */
+main {
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2.5rem;
+    background-color: rgba(221, 199, 174, 0.8);
+    border-radius: 2rem;
+    box-shadow: 0 4px 10px rgba(42, 85, 72, 0.25);
+}
+
+main h2 {
+    font-family: "Permanent Marker", cursive;
+    text-align: center;
+    font-size: 3.5rem;
+    margin-bottom: 2rem;
+    color: #2B5749;
+}
+
+/* === Facts List === */
+ol {
+    list-style: none;
+    padding-left: 0;
+    counter-reset: sloth-counter;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+ol li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+}
+
+ol li {
+    counter-increment: sloth-counter;
+    background-color: #ffffff;
+    border-left: 10px solid #eb6a0e;
+    border-radius: 1.5rem;
+    padding: 1.5rem 2rem 1.5rem 4.5rem;
+    margin-bottom: 2rem;
+    position: relative;
+    font-size: 1.4rem;
+    color: #2B5749;
+    box-shadow: 0 4px 10px rgba(42, 85, 72, 0.15);
+}
+
+ol li::before {
+    content: counter(sloth-counter);
+    position: absolute;
+    top: 3.5rem;
+    left: 0.5rem;
+    transform: translateY(-50%);
+    background-color: #74b084;
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.25);
+}
+
+/* === Text Emphasis === */
+strong {
+    color: #2B5749;
+}
+
+em {
+    color: #eb6a0e;
+    font-style: italic;
+}
