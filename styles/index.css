@@ -1,0 +1,42 @@
+
+.center-image {
+    display: block;
+    margin: 30px auto 50px auto;
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    border: 4px solid #FFD700;
+    outline: 3px dashed #FF69B4;
+    outline-offset: 5px;
+    animation: gentle-rotate 8s ease-in-out infinite;
+    transition: transform 0.3s ease;
+}
+
+.center-image:hover {
+    animation-play-state: paused;
+    transform: scale(1.05);
+}
+
+@keyframes gentle-rotate {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(2deg); }
+    50% { transform: rotate(0deg); }
+    75% { transform: rotate(-2deg); }
+    100% { transform: rotate(0deg); }
+}
+
+
+footer {
+    color: #FF69B4;           
+    font-size: 1.2em;        
+    font-weight: bold;        
+    background-color: rgba(255, 255, 0, 0.3);  
+    padding: 20px;         
+    border-radius: 10px;     
+}
+
+h1 {
+    color: #D84315;
+}
